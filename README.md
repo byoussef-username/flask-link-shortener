@@ -1,4 +1,4 @@
-# Link Shortener
+# Link Shortener  VIDEO EXCUTION https://youtu.be/CGr2wH9XxUU
 
 Application de raccourcissement de liens avec Flask et MongoDB, incluant une interface graphique Tkinter.
 
